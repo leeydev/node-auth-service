@@ -1,3 +1,6 @@
+![GitHub](https://img.shields.io/github/license/leeydev/node-auth-service)
+![Version](https://img.shields.io/github/package-json/v/leeydev/node-auth-service)
+
 # node-auth-service
 
 Professional Authentication Service built with Node.js.
